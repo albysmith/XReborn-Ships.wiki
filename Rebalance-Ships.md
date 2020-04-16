@@ -1,4 +1,7 @@
-We can consume arbitrary data formats to generate and maintain alternatives to xreborn_shipfiles. Csv, json, xml, or a link to google sheets, we do not care what format you choose or how you name your rows/keys as long as they are mappable to values in the macros/wares somewhat like the examples below.    
+We can consume arbitrary data formats to generate and maintain alternatives to xreborn_shipfiles. Csv, json, xml, or a link to google sheets, we do not care what format you choose or how you name your rows/keys as long as they are mappable to values in the macros/wares somewhat like the examples below. 
+
+If you have an idea that is in line with Vanilla balance it will be included with credit. Sizeable groups of changes that do not conform with Vanilla balance will be added into an alternative to xreborn_shipfiles that will be maintained by XReborn as insert_your_cool_mod_name.
+   
 #### Google Sheets https://docs.google.com/spreadsheets/u/0/
 
 ###### Almost sent you guys to the actual specification for json and csv but they are dry as a bone 
@@ -128,4 +131,3 @@ people = 2394
 </macros>
 ```
 
-    If you have an idea that is in line with Vanilla balance it will be included with credit. Sizeable groups of changes that do not conform with Vanilla balance will be added into an alternative to xreborn_shipfiles that will be maintained by XReborn as insert_your_cool_mod_name.
