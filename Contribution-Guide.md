@@ -1,4 +1,3 @@
-# XReborn Contribution Guide
 #### This guide references mod files by exact name
     We aim to be as inclusive and supportive as possible, to that end we have compiled instructions on SOME of the ways you can contribute. Please do not feel trapped into following the exact letter of this guide.   
     
