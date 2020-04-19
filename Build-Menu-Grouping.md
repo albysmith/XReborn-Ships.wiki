@@ -12,4 +12,4 @@
 |Shield   | yes  | yes  |  yes  |
 |Engine   |  yes |  yes |  no   |
 |Turret   |   yes| no   | yes   |
-##### * Do not mix turret or engine sizes
+##### * Do not mix turret, engine, or shield sizes
