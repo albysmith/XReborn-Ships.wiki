@@ -37,7 +37,7 @@ to:
 ```xml
 <entry name="example_units_size_l_canteran_miner_01_macro" value="Extensions/your_module_name_here/macros/large/example_units_size_l_canteran_miner_01_macro" />
 ```
-in: xreborn_large/libraries/wares.xml
+in: xreborn_miners/libraries/wares.xml
     - copy the file, delete irrelevant ware entries, and change
 ```xml
 <ware id="units_size_l_canteran_miner_02_ware"
