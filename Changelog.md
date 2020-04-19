@@ -1,9 +1,9 @@
-#### v1.03 (not yet released)
+#### v1.03
 - added better error messages to xreborn_ship_converter
 - activated liquid traders and miners
-- included xreborn_debug sub-module to aid in testing efforts; does not start enabled
 - added large turrets to L and XL ships
 - corrected lowercase filepath issues that caused errors on Linux machines
+- adjusted connection groups for turrets, weapons and engines; corrects a UI freeze in the buy ship menu
 - additional bug fixes (storage, missing guns)
 
 #### v1.02
