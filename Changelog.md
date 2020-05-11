@@ -1,3 +1,10 @@
+#### v1.04 (not yet released)
+- updated cockpit design for M and S ships; should be less noticeable both in space and in buy ship menu
+- moved placement of cockpits in L and XL ships which had previously experienced clipping/other errors
+- updated t-files to differentiate variants and clarify ships with Liquid/Gas storage (fixed storage issues, too)
+- fixed a bug in which drones could not undock from ships
+- updated shipgroups and wares to separate ship variants to different factions
+
 #### v1.03
 - added better error messages to xreborn_ship_converter
 - activated liquid traders and miners
