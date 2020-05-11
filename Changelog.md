@@ -1,7 +1,7 @@
-#### v1.04 (not yet released)
+#### v1.04
 - updated cockpit design for M and S ships; should be less noticeable both in space and in buy ship menu
 - moved placement of cockpits in L and XL ships which had previously experienced clipping/other errors
-- updated t-files to differentiate variants and clarify ships with Liquid/Gas storage (fixed storage issues, too)
+- updated English t-files to differentiate variants and clarify ships with Liquid/Gas storage (fixed storage issues, too)
 - fixed a bug in which drones could not undock from ships
 - updated shipgroups and wares to separate ship variants to different factions
 
