@@ -4,6 +4,7 @@
 - updated English t-files to differentiate variants and clarify ships with Liquid/Gas storage
 - fixed a bug in which drones could not undock from ships
 - updated shipgroups and wares to separate ship variants across different factions
+- added xs docks to all smalls; you can now enter in your spacesuit
 
 #### v1.03
 - added better error messages to xreborn_ship_converter
