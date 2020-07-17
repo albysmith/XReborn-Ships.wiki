@@ -1,4 +1,4 @@
-#### v1.04 (not yet released)
+#### v1.04
 - updated cockpit design for M/S ships; should be less noticeable in both space and buy-ship menu
 - moved placement of cockpits in L/XL ships which had previously experienced clipping/other errors
 - updated English t-files to differentiate variants and clarify ships with Liquid/Gas storage
